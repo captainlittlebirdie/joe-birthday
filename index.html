@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b32">
+  <title>Happy Birthday, Joe</title>
+  <style>
+    :root{--forest:#183b32;--deep:#102820;--cream:#f7f1e7;--paper:#fffaf1;--wine:#7a3444;--gold:#c7a66a;--ink:#24352e;--muted:#6e776f}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+    .hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:70px 22px;color:var(--cream);background:radial-gradient(circle at 75% 15%,#426858 0,transparent 28%),linear-gradient(145deg,var(--deep),var(--forest) 65%,#315747);position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:360px;height:360px;left:-180px;bottom:-210px}
+    .hero:after{width:470px;height:470px;left:auto;right:-260px;bottom:auto;top:-270px}
+    .hero-inner{max-width:760px;position:relative;z-index:1}
+    .eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#dfc99e}
+    h1{font-size:clamp(3.3rem,9vw,6.6rem);font-weight:400;line-height:.98;margin:24px 0}
+    .hero p{font-size:1.15rem;line-height:1.8;color:#f0e9dc;max-width:560px;margin:0 auto 30px}
+    .button{display:inline-block;border:1px solid var(--gold);padding:13px 22px;color:var(--cream);text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;transition:.2s}
+    .button:hover{background:var(--gold);color:var(--deep)}
+    .scroll{margin-top:42px;font:10px Arial,sans-serif;letter-spacing:.2em;color:#d9cfbd}
+    main{max-width:960px;margin:auto;padding:0 22px 90px}
+    section{padding:76px 0;border-bottom:1px solid #dcd3c4}
+    .section-kicker{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--wine);margin-bottom:13px}
+    h2{font-size:clamp(2rem,5vw,3rem);font-weight:400;color:var(--forest);margin:0 0 16px}
+    .intro{font-size:1.05rem;line-height:1.8;color:#59655d;max-width:680px}
+    .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .polaroid{background:var(--paper);padding:12px 12px 18px;box-shadow:0 8px 25px #26382c12;transform:rotate(-1deg)}
+    .polaroid:nth-child(2){transform:rotate(1.3deg);margin-top:20px}
+    .polaroid:nth-child(3){transform:rotate(-.5deg)}
+    .photo-slot{aspect-ratio:4/5;background:linear-gradient(145deg,#e7dfd1,#d5c9b6);display:grid;place-items:center;text-align:center;padding:18px;color:#6b6b5c;font:12px Arial,sans-serif;line-height:1.6}
+    .photo-slot img{width:100%;height:100%;object-fit:cover}
+    .caption{text-align:center;padding-top:13px;font-style:italic;color:#586259}
+    .note{background:#eee5d7;border-left:3px solid var(--gold);padding:17px 20px;margin-top:28px;line-height:1.7}
+    .media-card{background:var(--paper);padding:25px;margin-top:26px;box-shadow:0 8px 25px #26382c0d}
+    .media-placeholder{border:1px dashed #b9aa91;padding:28px;text-align:center;color:#6d746a;font:13px Arial,sans-serif;line-height:1.7}
+    video{width:100%;max-height:460px;background:#172b23}
+    .audio-link{display:inline-block;color:var(--wine);margin-top:8px}
+    .dog-frame{background:#e8dfd1;padding:18px;text-align:center;margin-top:25px}
+    .dog-frame img{max-width:100%;max-height:420px;object-fit:contain}
+    .voucher-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+    .voucher{background:var(--paper);border:1px solid #e3d8c6;padding:24px 20px;min-height:210px;position:relative}
+    .voucher:before{content:"✦";color:var(--gold);font-size:18px}
+    .voucher h3{font-size:1.35rem;font-weight:400;color:var(--wine);margin:13px 0 9px}
+    .voucher p{font-size:.95rem;line-height:1.65;color:#5e685f}
+    .reveal{margin-top:28px;background:var(--forest);color:var(--cream);border:0;padding:16px 22px;font:11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+    .surprise{display:none;background:#eee5d7;padding:25px;margin-top:16px;line-height:1.8}
+    .surprise.open{display:block;animation:fade .5s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .closing{background:var(--forest);color:var(--cream);padding:58px 30px;text-align:center;margin-top:76px}
+    .closing h2{color:var(--cream)}
+    .closing p{max-width:650px;margin:18px auto 0;line-height:1.9;color:#eee6d9}
+    footer{text-align:center;padding:30px 15px;color:#7a8077;font:10px Arial,sans-serif;letter-spacing:.15em}
+    @media(max-width:680px){.photo-grid,.voucher-grid{grid-template-columns:1fr}.polaroid:nth-child(2){margin-top:0}.photo-grid{max-width:380px;margin-left:auto;margin-right:auto}.voucher{min-height:0}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">A little something for you</div>
+      <h1>Happy Birthday,<br>Joe.</h1>
+      <p>A small collection of memories, a few surprises, and some adventures still waiting to happen.</p>
+      <a class="button" href="#inside">Open your birthday surprise</a>
+      <div class="scroll">SCROLL A LITTLE ↓</div>
+    </div>
+  </header>
+
+  <main id="inside">
+    <section>
+      <div class="section-kicker">01 / The little things</div>
+      <h2>Some moments worth keeping</h2>
+      <p class="intro">A few snapshots from our little corner of the world. This is where we'll put some favourite photos and memories.</p>
+      <div class="photo-grid">
+        <div class="polaroid"><div class="photo-slot">Add a favourite photo<br><small>photo-1.jpg</small></div><div class="caption">One for the memory box</div></div>
+        <div class="polaroid"><div class="photo-slot">Add another photo<br><small>photo-2.jpg</small></div><div class="caption">A moment I like</div></div>
+        <div class="polaroid"><div class="photo-slot">And one more<br><small>photo-3.jpg</small></div><div class="caption">To be continued…</div></div>
+      </div>
+      <div class="note">A little reminder: if it's a butterfly moment, absolute truth only. And if it's a dodo moment… well, you know. 🦤</div>
+    </section>
+
+    <section>
+      <div class="section-kicker">02 / A song for you</div>
+      <h2>Press play</h2>
+      <p class="intro">There's a song that makes me think of you. Add its Spotify, YouTube or other music link here.</p>
+      <div class="media-card">
+        <div class="media-placeholder">Replace this with your song link<br><small>In the HTML, find “ADD_SONG_LINK” and paste the URL.</small></div>
+        <p><a class="audio-link" href="ADD_SONG_LINK" target="_blank" rel="noopener">Listen to our song ↗</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-kicker">03 / A tiny performance</div>
+      <h2>I've been practising something…</h2>
+      <p class="intro">A little piano moment, especially for your birthday. Add the video recording here — the sound will play too.</p>
+      <div class="media-card">
+        <div class="media-placeholder">Your piano video will appear here<br><small>Upload your video as piano-video.mp4, then we'll add it to this page.</small></div>
+        <!-- Once uploaded, replace the placeholder above with:
+        <video controls playsinline preload="metadata"><source src="piano-video.mp4" type="video/mp4"></video>
+        -->
+      </div>
+    </section>
+
+    <section>
+      <div class="section-kicker">04 / Special guests</div>
+      <h2>A message from Otto &amp; Gifu</h2>
+      <p class="intro">Two very important birthday guests have something to say.</p>
+      <div class="dog-frame">
+        <div class="media-placeholder">Otto &amp; Gifu's birthday GIF goes here<br><small>Upload the GIF as dogs-birthday.gif, then we'll add it here.</small></div>
+        <!-- Once uploaded, replace the placeholder above with:
+        <img src="dogs-birthday.gif" alt="Otto and Gifu wishing Joe a happy birthday">
+        -->
+      </div>
+    </section>
+
+    <section>
+      <div class="section-kicker">05 / To be redeemed</div>
+      <h2>Adventures with your name on them</h2>
+      <p class="intro">A few little promises of time together. No expiry date — the best plans are worth waiting for.</p>
+      <div class="voucher-grid">
+        <article class="voucher"><h3>A Luxembourg toast</h3><p>A Crémant tasting, a little Luxembourg hospitality, and a proper toast to the occasion.</p></article>
+        <article class="voucher"><h3>A Munich adventure</h3><p>One activity together during our Munich trip. You can help choose the adventure.</p></article>
+        <article class="voucher"><h3>Summer, 2027</h3><p>Festival passes for two. Good music, good company, and a summer memory to make.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-kicker">06 / One last thing</div>
+      <h2>There's more…</h2>
+      <p class="intro">Because a birthday deserves at least one little surprise.</p>
+      <button class="reveal" id="revealBtn" type="button" aria-expanded="false">Open your final surprise ✦</button>
+      <div class="surprise" id="surprise">I hope this next year brings you plenty of reasons to laugh, things to look forward to, and adventures that turn into favourite memories. Happy birthday. ❤️</div>
+    </section>
+
+    <div class="closing">
+      <div class="eyebrow">Made with care</div>
+      <h2>Happy Birthday, Joe.</h2>
+      <p>Here's to another year of little moments, unexpected adventures, and stories still to be written.</p>
+    </div>
+  </main>
+  <footer>MADE JUST FOR YOU · 27 DECEMBER 2026</footer>
+  <script>
+    const button = document.getElementById('revealBtn');
+    const surprise = document.getElementById('surprise');
+    button.addEventListener('click', () => {
+      const open = surprise.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = open ? 'Close your surprise ✦' : 'Open your final surprise ✦';
+    });
+  </script>
+</body>
+</html>
